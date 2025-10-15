@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/user/user",
+    "pages/courseware/courseware",
+    "pages/login/login",
+    "pages/courseware/courseware-details",
+    "pages/user/user-edit",
+    "pages/courseware/courseware-deep"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "码神课件助手",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f0f0f0"
+  },
+  "tabBar": {
+    "borderStyle": "black",
+    "backgroundColor": "#f1f1f1",
+    "color": "#8F8F94",
+    "selectedColor": "#000000",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "iconPath": "static/icon/home2.png",
+        "selectedIconPath": "static/icon/home.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/courseware/courseware",
+        "iconPath": "static/icon/courseware2.png",
+        "selectedIconPath": "static/icon/courseware.png",
+        "text": "课件管理"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "iconPath": "static/icon/user2.png",
+        "selectedIconPath": "static/icon/user.png",
+        "text": "我"
+      }
+    ]
+  },
+  "usingComponents": {},
+  "sitemapLocation": "sitemap.json"
+}

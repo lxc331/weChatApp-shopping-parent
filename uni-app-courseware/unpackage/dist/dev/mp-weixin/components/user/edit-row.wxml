@@ -1,0 +1,1 @@
+<view class="row"><view class="left"><block wx:if="{{$slots.left}}"><slot name="left"></slot></block><block wx:else>昵称</block></view><view class="right"><block wx:if="{{$slots.right}}"><slot name="right"></slot></block><block wx:else>初七</block><u-icon class="arrow-right" vue-id="1d56ec56-1" name="arrow-right" color="#d1d1d1" size="28" bind:__l="__l"></u-icon></view></view>
