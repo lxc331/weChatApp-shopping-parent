@@ -293,7 +293,7 @@
 					transition: all 0.3s ease-out;
 
 					&.on {
-						width: (100%/3);
+            width: calc(100% / 3);
 					}
 				}
 			}

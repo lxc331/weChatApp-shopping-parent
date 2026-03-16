@@ -71,15 +71,9 @@
 }
 .modal {
   position: absolute;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-          align-items: center;
+  justify-content: center;
+  align-items: center;
   top: 0;
   width: 100vw;
   height: 100vh;
@@ -88,19 +82,14 @@
   z-index: -1;
 }
 .modal.show-modal {
-  -webkit-animation: showModal .1s linear;
-          animation: showModal .1s linear;
+  -webkit-animation: showModal 0.1s linear;
+          animation: showModal 0.1s linear;
   z-index: 10;
-  opacity: .7;
+  opacity: 0.7;
 }
 .modal .center {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
-          flex-direction: column;
+  flex-direction: column;
   background-color: white;
   width: 60vw;
 }
@@ -110,25 +99,16 @@
   padding: 20rpx 0;
 }
 .modal .center .footer {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
+  justify-content: center;
   padding: 20rpx;
 }
 .gender-choose {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-justify-content: space-around;
-          justify-content: space-around;
+  justify-content: space-around;
   border-bottom: 2rpx solid #e2e2e2;
   padding: 30rpx 0;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-          align-items: center;
+  align-items: center;
 }
 .gender-choose view {
   width: 80rpx;
@@ -136,8 +116,7 @@
   line-height: 80rpx;
   text-align: center;
   border-radius: 50%;
-  -webkit-transition: background-color .5s;
-  transition: background-color .5s;
+  transition: background-color 0.5s;
 }
 .gender-choose .maleActive {
   background-color: #2775b6;
@@ -152,12 +131,10 @@
   padding: 10rpx;
   margin: 20rpx;
   border-radius: 10rpx;
-  -webkit-box-shadow: 0px 1px 2px #d6d6d6;
-          box-shadow: 0px 1px 2px #d6d6d6;
+  box-shadow: 0px 1px 2px #d6d6d6;
 }
 .portrait {
   width: 100rpx;
   height: 100rpx;
   border-radius: 20rpx;
 }
-

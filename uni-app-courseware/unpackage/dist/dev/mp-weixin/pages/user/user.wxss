@@ -40,17 +40,12 @@ page.data-v-80842834 {
 .user-head .user-wrapper.data-v-80842834 {
   position: absolute;
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
+  justify-content: center;
   bottom: -75rpx;
 }
 .user-head .user-wrapper .user-section.data-v-80842834 {
-  -webkit-box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
-          box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
+  box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
   position: relative;
   width: 100%;
   height: 150rpx;
@@ -64,20 +59,15 @@ page.data-v-80842834 {
   position: absolute;
   top: -60rpx;
   left: 70rpx;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-align: end;
-  -webkit-align-items: flex-end;
-          align-items: flex-end;
+  align-items: flex-end;
 }
 .user-head .user-wrapper .user-section .user-info image.data-v-80842834 {
   width: 140.67rpx;
   height: 140.67rpx;
   border-radius: 50%;
   margin-right: 50rpx;
-  -webkit-box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
-          box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
+  box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
 }
 .user-head .user-wrapper .user-section .user-info .username.data-v-80842834 {
   margin-bottom: 20rpx;
@@ -88,32 +78,19 @@ page.data-v-80842834 {
   margin-right: 20rpx;
 }
 .functions.data-v-80842834 {
-  -webkit-box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
-          box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
+  box-shadow: 0rpx 8rpx 25rpx rgba(0, 0, 0, 0.2);
   background-color: white;
   margin: 0 40rpx;
   padding: 40rpx 20rpx;
   border-radius: 10rpx;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-          align-items: center;
-  -webkit-flex-wrap: wrap;
-          flex-wrap: wrap;
+  align-items: center;
+  flex-wrap: wrap;
 }
 .functions .function.data-v-80842834 {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
-          flex-direction: column;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
-          align-items: center;
+  flex-direction: column;
+  align-items: center;
   width: 25%;
 }
 .functions .function .name.data-v-80842834 {
@@ -129,12 +106,8 @@ page.data-v-80842834 {
 }
 .kefu-content.data-v-80842834 {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
+  justify-content: center;
 }
 .kefu-content .kefu.data-v-80842834 {
   width: 400rpx;
@@ -142,13 +115,9 @@ page.data-v-80842834 {
 }
 .divider.data-v-80842834 {
   margin-top: 70rpx;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
   padding: 40rpx 0 10rpx 40rpx;
-  -webkit-box-align: end;
-  -webkit-align-items: flex-end;
-          align-items: flex-end;
+  align-items: flex-end;
 }
 .divider .front.data-v-80842834 {
   font-size: 35rpx;
@@ -159,4 +128,3 @@ page.data-v-80842834 {
   font-size: 25rpx;
   color: #c3c3c3;
 }
-

@@ -38,11 +38,8 @@
   width: 100vw;
 }
 .coursewares.data-v-92bb8f34 {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-flex-wrap: wrap;
-          flex-wrap: wrap;
+  flex-wrap: wrap;
   height: 100vh;
 }
 .coursewares .courseware.data-v-92bb8f34 {
@@ -72,12 +69,8 @@
   color: #2C405A;
 }
 .coursewares .courseware .info .price-addbtn.data-v-92bb8f34 {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-          justify-content: space-between;
+  justify-content: space-between;
   padding: 10rpx 20rpx;
 }
 .coursewares .courseware .info .price-addbtn .price.data-v-92bb8f34 {
@@ -91,12 +84,8 @@
 }
 .swiper.data-v-92bb8f34 {
   width: 100%;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
+  justify-content: center;
 }
 .swiper .swiper-box.data-v-92bb8f34 {
   width: 100%;
@@ -122,36 +111,25 @@
   height: 5rpx;
   border-radius: 3rpx;
   overflow: hidden;
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
 }
 .swiper .swiper-box .indicator .dots.data-v-92bb8f34 {
   width: 0rpx;
   background-color: white;
-  -webkit-transition: all 0.3s ease-out;
   transition: all 0.3s ease-out;
 }
 .swiper .swiper-box .indicator .dots.on.data-v-92bb8f34 {
-  width: 33.33333%;
+  width: 33.3333333333%;
 }
 .center.data-v-92bb8f34 {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-          justify-content: center;
+  justify-content: center;
   padding: 50rpx 0;
 }
 .divider.data-v-92bb8f34 {
-  display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
   padding: 20rpx;
-  -webkit-box-align: end;
-  -webkit-align-items: flex-end;
-          align-items: flex-end;
+  align-items: flex-end;
 }
 .divider .front.data-v-92bb8f34 {
   font-size: 35rpx;
@@ -162,4 +140,3 @@
   font-size: 25rpx;
   color: #cccccc;
 }
-
