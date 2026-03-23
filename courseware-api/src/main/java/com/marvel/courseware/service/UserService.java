@@ -7,6 +7,7 @@ import com.alibaba.fastjson.JSONObject;
 import com.baomidou.mybatisplus.core.toolkit.Wrappers;
 import com.marvel.courseware.common.JWTUtils;
 import com.marvel.courseware.common.RedisKey;
+import com.marvel.courseware.handler.UserThreadLocal;
 import com.marvel.courseware.mapper.UserMapStruct;
 import com.marvel.courseware.mapper.UserMapper;
 import com.marvel.courseware.model.WXAuth;
@@ -15,6 +16,7 @@ import com.marvel.courseware.pojo.User;
 import com.marvel.courseware.pojo.dto.UserDto;
 import com.marvel.courseware.vo.common.Result;
 import com.marvel.courseware.vo.common.ResultCode;
+import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -96,5 +98,35 @@ public class UserService {
         }
         return Result.FAIL();
     }
-
+    public Result userinfo(String token, Boolean refresh) {
+        /**
+         * 1. 根据token 来验证此token 是否有效
+         * 2. refresh 如果为true 代表刷新 重新生成token和redis里面重新存储 续期
+         * 3. false直接返回用户信息 -》 redis中 查询出来 直接返回
+         */
+        token = token.replace("Bearer ","");
+        boolean verify = JWTUtils.verify(token);
+        if (!verify){
+            return Result.FAIL("未登录");
+        }
+        String userJson = redisTemplate.opsForValue().get(RedisKey.TOKEN + token);
+        if (StringUtils.isBlank(userJson)){
+            return Result.FAIL("未登录");
+        }
+        UserDto userDto = JSON.parseObject(userJson, UserDto.class);
+        if (refresh){
+            token = JWTUtils.sign(userDto.getId());
+            userDto.setToken(token);
+            redisTemplate.opsForValue().set(RedisKey.TOKEN+token,JSON.toJSONString(userDto),7,TimeUnit.DAYS);
+        }
+        return Result.SUCCESS(userDto);
+    }
+    public Result userinfo(Boolean refresh) {
+        UserDto userDto = UserThreadLocal.get();
+        if (refresh){
+            //刷新token
+            redisTemplate.opsForValue().set(RedisKey.TOKEN + userDto.getToken(),JSON.toJSONString(userDto),7,TimeUnit.DAYS);
+        }
+        return Result.SUCCESS(userDto);
+    }
 }

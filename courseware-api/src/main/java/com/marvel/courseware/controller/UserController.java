@@ -8,9 +8,9 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.HashMap;
 
-import static jdk.nashorn.internal.runtime.regexp.joni.Config.log;
+import lombok.extern.slf4j.Slf4j;
 
-
+@Slf4j
 @RestController
 @RequestMapping("user")
 public class UserController {
@@ -30,5 +30,10 @@ public class UserController {
         HashMap<String, String> hashMap = new HashMap<>();
         hashMap.put("sessionId", sessionId);
         return Result.SUCCESS(hashMap);
+    }
+    @GetMapping("userinfo")
+    public Result userinfo(@RequestHeader("Authorization") String token,
+                           Boolean refresh){
+        return userService.userinfo(token,refresh);
     }
 }
